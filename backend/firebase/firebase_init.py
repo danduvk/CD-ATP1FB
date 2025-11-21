@@ -7,19 +7,24 @@ from google.cloud import storage
 FIREBASE_DIR = os.path.dirname(os.path.abspath(__file__))
 BACKEND_DIR = os.path.dirname(FIREBASE_DIR)
 PROJECT_ROOT = os.path.dirname(BACKEND_DIR)
-SA_PATH = os.path.join(PROJECT_ROOT, "serviceAccountKey.json")
+
+# 1. Check if path is explicitly set in environment (Render/Cloud)
+if "GOOGLE_APPLICATION_CREDENTIALS" in os.environ:
+    SA_PATH = os.environ["GOOGLE_APPLICATION_CREDENTIALS"]
+else:
+    # 2. Fallback to local file in project root
+    SA_PATH = os.path.join(PROJECT_ROOT, "serviceAccountKey.json")
+    # Set it so Firebase Admin can find it
+    os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = SA_PATH
 
 if not os.path.exists(SA_PATH):
     raise FileNotFoundError(
         f"❌ Firebase service account key NOT found at: {SA_PATH}\n"
         "1. Download your service account key from Firebase Console.\n"
         "2. Rename it to 'serviceAccountKey.json'.\n"
-        "3. Place it in the project root directory.\n"
+        "3. Place it in the project root directory OR set GOOGLE_APPLICATION_CREDENTIALS env var.\n"
         "(See 'serviceAccountKey.example.json' for the expected structure)"
     )
-
-# Set environment variable
-os.environ["GOOGLE_APPLICATION_CREDENTIALS"] = SA_PATH
 
 # Initialize Firebase Admin
 if not firebase_admin._apps:

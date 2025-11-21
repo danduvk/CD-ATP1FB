@@ -16,7 +16,6 @@ __pycache__/
 serviceAccountKey.json
 
 # Ignore user uploads and logs
-uploads/
 ans.txt
-
-
+.idx
+envdata.txt

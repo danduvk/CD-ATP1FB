@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: cd-app1fb
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.app:app --host 0.0.0.0 --port 10000
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: GCS_BUCKET_NAME
+        value: chaduvuguru-books
+      # You must add GOOGLE_API_KEY manually in the Render Dashboard
+      # You must upload serviceAccountKey.json as a "Secret File" in Render Dashboard
+      # and set GOOGLE_APPLICATION_CREDENTIALS to /etc/secrets/serviceAccountKey.json
