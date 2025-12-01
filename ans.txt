@@ -1,576 +1,566 @@
 ================================================================================
-QUERY LOG - 2025-11-21 14:10:57
+QUERY LOG - 2025-12-01 11:28:48
 ================================================================================
 
 1. ORIGINAL QUERY:
-   hey why do you think people probably always did not live in the Tundra region
+   explain about the use of maps
 
 2. REFORMULATED QUERY:
-   Analyze the environmental reasons explaining why permanent human settlement was historically difficult in the Tundra region.
-   Classification: conceptual
+   Describe the various uses and applications of maps, including their roles in planning, military operations, and development.
+   Classification: factual
    Conceptual Score: 0.90
 
 3. CHAPTER RANKING (5 chapters):
-   1. The Polar Regions (relevance: 0.36)
-   2. Landlords and Tenants under the British and the Nizam (relevance: 0.286)
-   3. Understanding Poverty (relevance: 0.281)
-   4. Disaster Management (relevance: 0.247)
-   5. Impact of Technology on Livelihoods (relevance: 0.242)
+   1. Reading and Analysis of Maps (relevance: 0.654)
+   2. Impact of Technology on Livelihoods (relevance: 0.157)
+   3. The Polar Regions (relevance: 0.153)
+   4. The Indian Constitution (relevance: 0.145)
+   5. Disaster Management (relevance: 0.142)
 
 4. TOP 10 SEMANTIC SEARCH RESULTS:
 
-   --- Semantic Result #1 (score: 0.5962) ---
-   Chapter: The Polar Regions
-   Text: periods of wealth, education, and
-employment. This was followed by
-periods of poverty and disorganisation.
-Each wave of activity has drawn the
-Eskimos into contact with different social
-and economic forces. The once isolated
-northlands have been opened up by air
-travel, highways, powerful modern shi...
+   --- Semantic Result #1 (score: 0.7842) ---
+   Chapter: Reading and Analysis of Maps
+   Text: them as secrets. This information is available
+to all this people for study and use today.
+Do you think this free access to
+maps is a good thing? Why?
+  Why do you think did the colonial
+powers invest so much money to
+prepare detailed maps?
+  Find out about the lives of some of
+the great explorers l...
 
-   --- Semantic Result #2 (score: 0.5599) ---
-   Chapter: The Polar Regions
-   Text: 4. Eskimos 5. Kayaks 6. Igloo
-1. Re-write the false statements with correct ones: (AS1)
-a) Animal body parts were used only in clothing.
-b) Major part of the food includes vegetables.
-c) Popular games amongst the people in Tundra are closely related to their daily
-lives.
-d) Contact with people from ...
+   --- Semantic Result #2 (score: 0.7793) ---
+   Chapter: Reading and Analysis of Maps
+   Text: a mobile telephone company that wants to
+spread its network in an area will need the
+maps of villages, towns and hills and
+forests to set up microwave towers.
+If someone wants to choose an
+appropriate place to set up a hospital
+what kind of maps would be useful
+to them? Make a list.
+Why do you think...
 
-   --- Semantic Result #3 (score: 0.5492) ---
-   Chapter: The Polar Regions
-   Text: with the strong winds and storms. So, most
-of the tundra region is tree-less.
-Mention five points about
-the summer in Tundra.
-Fill in the blanks
-- The sun does not
-appear during the
-month of ______
-and________
-- At this time, the
-water______ and
-the plants_______
-How do the people of
-Tundra get ligh...
+   --- Semantic Result #3 (score: 0.7508) ---
+   Chapter: Reading and Analysis of Maps
+   Text: which have very little drinking water. We
+can compare this map with maps showing
+water resources – rainfall, groundwater and
+rivers. Based on this comparison we can
+decide what is the best way to make drinking
+water available to all the people of the
+region – by sinking tube wells or building
+dams a...
 
-   --- Semantic Result #4 (score: 0.4735) ---
-   Chapter: The Polar Regions
-   Text: The Eskimos first entered North
-America about 5,000 years ago, crossing
-the Bering Straits from Asia. Today, the
-Eskimo population is not large, but it is
-growing.
-Why do you think people probably
-always did not live in the Tundra
-region?
-Fig 4.4: A very old photograph of Siberian Yupik woman
-holdin...
+   --- Semantic Result #4 (score: 0.6886) ---
+   Chapter: Reading and Analysis of Maps
+   Text: information that we consider important
+about a place – for example, distribution
+of rainfall, soil types, population,
+languages spoken by people, crops grown,
+markets, schools, etc. A map maker may
+also leave out many features visible on a
+photo, like individual houses, trees, etc. A
+map actually is...
 
-   --- Semantic Result #5 (score: 0.4446) ---
-   Chapter: The Polar Regions
-   Text: the traders. The outsiders in turn provided
-a steady source of metal tools and rifles.
-Because of the new tools and weapons
-and the new demand for fur, animals were
-hunted and killed in greater numbers. In
-some areas, animals such as caribou and
-seals were hunted almost to extinction.
-These outsider...
+   --- Semantic Result #5 (score: 0.6253) ---
+   Chapter: Reading and Analysis of Maps
+   Text: sailed along the sea coasts of the Indian
+Ocean too may have maintained elaborate
+maps or sketches of the coastline, giving
+location of ports, shoals, islands etc.
+The understanding of latitudes and
+longitudes helped in fixing location of
+various places. We find Aryabhata using
+SCERT TELANGANA3Socia...
 
-   --- Semantic Result #6 (score: 0.4354) ---
-   Chapter: The Polar Regions
-   Text: and float into the ocean as icebergs.
-The land which was frozen and desolate
-in winter comes alive with colour during
-summer. When summer approaches, many
-multi-coloured plants, lichens, grass,
-shrubs and berries sprout all around. They
-bear flowers and fruits of different colours.
-Many birds and an...
+   --- Semantic Result #6 (score: 0.6210) ---
+   Chapter: Reading and Analysis of Maps
+   Text: place their own country in the middle
+of the map?
+Colonisation, Explorations,
+Military use and Map
+making
+When European powers
+colonised the entire continents
+like North and South Americas,
+Africa, Australia and Asia, they
+needed to know about the places,
+their climate, crops, mineral
+resources and ...
 
-   --- Semantic Result #7 (score: 0.4213) ---
-   Chapter: The Polar Regions
-   Text: Seasons in the Tundra
-In the Tundra region it is extremely
-cold. It is difficult to even imagine the cold
-in the Tundra. In India, the sun rises and sets
-everyday. But this does not happen in the
-tundra. It is almost dark throughout
-November, December and January, since
-the sun does not rise at all....
+   --- Semantic Result #7 (score: 0.6025) ---
+   Chapter: Reading and Analysis of Maps
+   Text: Similarities
+Differences
+3. Many people believe that the making of maps by the Colonial powers was a more powerful
+tool for exploitation and control of the colonies than guns. Do you agree? Why?(AS1)
+4. In what ways were the maps prepared by the British different from the one made by
+Ptolemy? (AS5)
+...
 
-   --- Semantic Result #8 (score: 0.4063) ---
-   Chapter: The Polar Regions
-   Text: way of life developed to
-meet the challenges of the
-Far North. This section
-describes that way of life,
-which the Eskimos followed
-until recently.
-The most commonly
-accepted meaning of  'Eskimo' is
-Fig 4.3: A photograph of people in Polar region, 1930
-Fig 4.2: The summer season in Tundra region
-SCER...
+   --- Semantic Result #8 (score: 0.6025) ---
+   Chapter: Reading and Analysis of Maps
+   Text: 1Social Studies Free distribution by T.S. Government 2019-20
+CHAPTER
+Reading and Analysis of Maps1
+You may recall making maps in Class VI and learning about maps which show heights.
+By now, you must have studied a large number of maps related to different places. Can you
+point out the difference bet...
 
-   --- Semantic Result #9 (score: 0.3757) ---
-   Chapter: The Polar Regions
-   Text: very large winter tents are made by placing
-heavy walrus skins over wood frames. On
-the northern coast of Alaska, dome-shaped
-houses are built of logs and whale ribs. The
-dome is raised over a depression in the
-ground and is covered with frozen turf. In
-Greenland, houses are built of stone slabs.
-Sn...
+   --- Semantic Result #9 (score: 0.5891) ---
+   Chapter: Reading and Analysis of Maps
+   Text: established that Mt Everest is the highest
+peak in the world (Mt Everest was named
+after George Everest, who measured its
+height for the first time using scientific
+methods). The survey began in Chennai
+Map 9: An early map of India
+SCERT TELANGANADiversity on the Earth8 Reading and Analysis of Maps
+...
 
-   --- Semantic Result #10 (score: 0.3638) ---
-   Chapter: The Polar Regions
-   Text: benches about one metre high. The rear
-bench is covered with animal skins and is
-used for sleeping. The side benches
-support racks for drying clothes, food
-supplies, and seal-oil lamps that provide
-light and heat. Sometimes, two large snow
-houses are joined together by tunnels.
-Some snow houses are ...
+   --- Semantic Result #10 (score: 0.5447) ---
+   Chapter: Reading and Analysis of Maps
+   Text: Satellite imageries are the photographs
+of the earth taken by the artificial satellites
+launched into the space. These are used in
+many ways: map making, planning,
+meteorology, forestry, warfare etc.
+You may be aware about the weather
+report in the daily newspapers and TV
+news channels. Try to colle...
 
 5. TOP 10 BM25 KEYWORD SEARCH RESULTS:
 
    --- BM25 Result #1 (score: 1.0000) ---
-   Chapter: The Polar Regions
-   Text: Can you imagine such a place? This region is very cold. So cold that only ice and snow can
-be seen - ice on land, ice on the streams, ice on the rivers and even the entire sea is frozen
-(recollect Chapter 2 of VI Class where you had answered about the frozen continent).
-Map 1: Polar regions in the
-N...
+   Chapter: Reading and Analysis of Maps
+   Text: which have very little drinking water. We
+can compare this map with maps showing
+water resources – rainfall, groundwater and
+rivers. Based on this comparison we can
+decide what is the best way to make drinking
+water available to all the people of the
+region – by sinking tube wells or building
+dams a...
 
-   --- BM25 Result #2 (score: 0.7831) ---
-   Chapter: The Polar Regions
-   Text: with the strong winds and storms. So, most
-of the tundra region is tree-less.
-Mention five points about
-the summer in Tundra.
-Fill in the blanks
-- The sun does not
-appear during the
-month of ______
-and________
-- At this time, the
-water______ and
-the plants_______
-How do the people of
-Tundra get ligh...
+   --- BM25 Result #2 (score: 0.8849) ---
+   Chapter: Reading and Analysis of Maps
+   Text: them as secrets. This information is available
+to all this people for study and use today.
+Do you think this free access to
+maps is a good thing? Why?
+  Why do you think did the colonial
+powers invest so much money to
+prepare detailed maps?
+  Find out about the lives of some of
+the great explorers l...
 
-   --- BM25 Result #3 (score: 0.6936) ---
-   Chapter: The Polar Regions
-   Text: Seasons in the Tundra
-In the Tundra region it is extremely
-cold. It is difficult to even imagine the cold
-in the Tundra. In India, the sun rises and sets
-everyday. But this does not happen in the
-tundra. It is almost dark throughout
-November, December and January, since
-the sun does not rise at all....
+   --- BM25 Result #3 (score: 0.4131) ---
+   Chapter: Minerals and Mining
+   Text: in your area, find out about the people
+who work and live there and also
+about how it affects the environment
+around the area. Also find out about
+how many people benefit from it.
+Fig 6.3
+SCERT TELANGANADiversity on the Earth66 Minerals and Mining
+To whom do the Minerals Belong?
+Minerals usually occ...
 
-   --- BM25 Result #4 (score: 0.6102) ---
-   Chapter: The Polar Regions
-   Text: periods of wealth, education, and
-employment. This was followed by
-periods of poverty and disorganisation.
-Each wave of activity has drawn the
-Eskimos into contact with different social
-and economic forces. The once isolated
-northlands have been opened up by air
-travel, highways, powerful modern shi...
-
-   --- BM25 Result #5 (score: 0.4058) ---
-   Chapter: The Polar Regions
-   Text: and float into the ocean as icebergs.
-The land which was frozen and desolate
-in winter comes alive with colour during
-summer. When summer approaches, many
-multi-coloured plants, lichens, grass,
-shrubs and berries sprout all around. They
-bear flowers and fruits of different colours.
-Many birds and an...
-
-   --- BM25 Result #6 (score: 0.2779) ---
-   Chapter: The Polar Regions
-   Text: 4. Eskimos 5. Kayaks 6. Igloo
-1. Re-write the false statements with correct ones: (AS1)
-a) Animal body parts were used only in clothing.
-b) Major part of the food includes vegetables.
-c) Popular games amongst the people in Tundra are closely related to their daily
-lives.
-d) Contact with people from ...
-
-   --- BM25 Result #7 (score: 0.2568) ---
-   Chapter: Forests:Using and Protecting
-   Text: water bodies, grazing...;
-e. rights including community tenures of habitat and habitation for primitive tribal groups
-and pre-agricultural communities;
-f. rights for conversion of Pattas or leases or grants issued by any local authority or
-any State Government on forest lands to titles;
-g. rights of...
-
-   --- BM25 Result #8 (score: 0.0659) ---
+   --- BM25 Result #4 (score: 0.2057) ---
    Chapter: Earth Movements and Seasons
-   Text: Belt.
-Will the Sun shine directly on our
-heads in Telangana during any month?
-If yes, in which month?
-Find out the belt in which Delhi is
-situated and if it would receive
-snowfall during winters.
-If you move further north or south of
-the Temperate Belt, you will reach the Polar
-Region. The seasons i...
+   Text: intermediate season between each of the
+three main seasons. These are called Ritus;
+the six ritus are Vasanta (Spring), Grishma
+(Summer), Varsha (Monsoon), Sharad
+(Autumn), Hemanta (pre-winter) and
+Shishira (winter). Each season is associated
+with certain agricultural operations and
+festivals. Vasan...
 
-   --- BM25 Result #9 (score: 0.0577) ---
-   Chapter: The Polar Regions
-   Text: way of life developed to
-meet the challenges of the
-Far North. This section
-describes that way of life,
-which the Eskimos followed
-until recently.
-The most commonly
-accepted meaning of  'Eskimo' is
-Fig 4.3: A photograph of people in Polar region, 1930
-Fig 4.2: The summer season in Tundra region
-SCER...
+   --- BM25 Result #5 (score: 0.0971) ---
+   Chapter: Reading and Analysis of Maps
+   Text: far apart, it represents a gentle slope, closer
+lines represent steep slope and uniformly
+spaced lines represent uniform slope.
+In this book, there are different
+thematic maps i.e. Relief and Drainage
+(p.14), Mean Annual Rainfall (p.15),
+Soils (p.16), Forests (p.55) and
+Minerals (p.64). Now, make a ...
+
+   --- BM25 Result #6 (score: 0.0484) ---
+   Chapter: Reading and Analysis of Maps
+   Text: a mobile telephone company that wants to
+spread its network in an area will need the
+maps of villages, towns and hills and
+forests to set up microwave towers.
+If someone wants to choose an
+appropriate place to set up a hospital
+what kind of maps would be useful
+to them? Make a list.
+Why do you think...
+
+   --- BM25 Result #7 (score: 0.0267) ---
+   Chapter: Performing Arts and Artistes in Modern Times
+   Text: compositions, typically on the theme of
+fulfillment of the love of a girl for her
+beloved.
+Kuchipudi :
+A group form of dance drama from
+Kuchipudi, a village in Andhra Pradesh,
+with all roles performed by men and
+themes based on mythology.
+SCERT TELANGANACulture and Communication230 Performing Arts a...
+
+   --- BM25 Result #8 (score: 0.0216) ---
+   Chapter: Reading and Analysis of Maps
+   Text: on maps with the help of these two lines
+became easy and useful for travellers and
+sailors who could orient the direction of
+their travel to their destinations. The
+sailors, in turn, helped the map makers by
+telling them about the places they visited.
+Ptolemy was one of the most famous
+geographers o...
+
+   --- BM25 Result #9 (score: 0.0035) ---
+   Chapter: National Movement - The Last Phase 1919-1947
+   Text: In the early hours of
+August 9
+th, 1942, the
+Government arrested most
+of the Congress leaders viz.,
+Gandhi, Patel, Nehru,
+Maulana Azad, Acharya
+Kriplani, Rajendra Prasad
+and others.  The people
+protest with hartals, strikes,
+processions all over the
+country. Unfortunately, the
+movement turned violen...
 
    --- BM25 Result #10 (score: 0.0000) ---
-   Chapter: Forests:Using and Protecting
-   Text: Where do forests grow? This is a
-difficult question to answer. Several
-thousand years ago, forests grew almost
-everywhere where there was soil, sunshine
-and rain. Thus, forests did not grow only in
-the Arctic regions or high up in the snow
-covered Himalayas or sandy or rocky
-deserts, or on sandy sea...
+   Chapter: Performing Arts and Artistes in Modern Times
+   Text: SCERT TELANGANA233Social Studies Free distribution by T.S. Government 2019-20
+crisis of livelihood. Since they are
+travelling artistes, they also lack modern
+school education and the only other
+profession they can adopt is that of
+unskilled workers.
+The government has stepped in to use
+some of these...
 
 6. FINAL HYBRID CHUNKS (Context sent to LLM):
 
-   --- Hybrid Chunk #1 (score: 0.6474) ---
-   Chapter: The Polar Regions
-   Text: with the strong winds and storms. So, most
-of the tundra region is tree-less.
-Mention five points about
-the summer in Tundra.
-Fill in the blanks
-- The sun does not
-appear during the
-month of ______
-and________
-- At this time, the
-water______ and
-the plants_______
-How do the people of
-Tundra get light in
-winter?
-The People of Tundra regions :
-Eskimos
-The Arctic is a region of vast, treeless
-plains, icy seas, and barren, rocky islands.
-This harsh, cold land is the home of the
-Eskimos. They live in the scattered
-settlements in Greenland, Canada, Alaska,
-and Siberia. For thousands of
-years, the Eskimos were
-isolated from other people.
-They lived by hunting and
-fishing and they developed a
-way of life well suited to
-their homeland.
-The Eskimos' traditional
-way of life developed to
-meet the challenges of the
-Far North. This section
-describes that way of life,
-which the Eskimos followed
-until recently.
-The most commonly
-accepted meaning of  'Eskimo' is
+   --- Hybrid Chunk #1 (score: 0.8555) ---
+   Chapter: Reading and Analysis of Maps
+   Text: which have very little drinking water. We
+can compare this map with maps showing
+water resources – rainfall, groundwater and
+rivers. Based on this comparison we can
+decide what is the best way to make drinking
+water available to all the people of the
+region – by sinking tube wells or building
+dams across streams or making tanks
+(cheruvus) or bringing water from distant
+places using large pipes. Similarly, we can
+plan agricultural development, planning and
+setting up of new industries, building roads,
+hospitals and schools with the help of maps.
+Can you suggest how maps can be used to
+plan and set up new schools and colleges?
+What are the different kinds of maps that
+would have to be studied for this?
+Maps are also used by companies to
+plan their business and work. For example,
+a mobile telephone company that wants to
+spread its network in an area will need the
+maps of villages, towns and hills and
+forests to set up microwave towers.
+If someone wants to choose an
 
-   --- Hybrid Chunk #2 (score: 0.6020) ---
-   Chapter: The Polar Regions
-   Text: periods of wealth, education, and
-employment. This was followed by
-periods of poverty and disorganisation.
-Each wave of activity has drawn the
-Eskimos into contact with different social
-and economic forces. The once isolated
-northlands have been opened up by air
-travel, highways, powerful modern ships,
-and satellite communications. These
-changes have produced great strains on
-the Eskimo way of life.
-Fig 4.10: Walrus
-hunting in
-Chukota during
-the 2000s
-SCERT TELANGANADiversity on the Earth48 The Polar Regions
-Do you think lives of people in Tundra have changed for better or worst because of
-their interaction with outside world? Give reasons for your answer.
-Look at the pictures in this chapter. How has that dress and hunting changed?
+   --- Hybrid Chunk #2 (score: 0.8265) ---
+   Chapter: Reading and Analysis of Maps
+   Text: them as secrets. This information is available
+to all this people for study and use today.
+Do you think this free access to
+maps is a good thing? Why?
+  Why do you think did the colonial
+powers invest so much money to
+prepare detailed maps?
+  Find out about the lives of some of
+the great explorers like David Living
+stone, Stanley, Amudsan, etc. Find out
+who sponsored their expeditions and
+why?
+Use of maps in our times
+As we saw above, maps were made and
+used for a variety of purposes: for trade,
+sailing, for conquests and colonising and
+for fighting wars. In our own times, maps
+are used extensively for planning and
+development of countries. This requires
+planners to identify the resources available
+in a region and the problems faced by it.
+This is done with the help of maps. For
+example, we can make a map of regions
+which have very little drinking water. We
+can compare this map with maps showing
+water resources – rainfall, groundwater and
+rivers. Based on this comparison we can
+
+   --- Hybrid Chunk #3 (score: 0.4723) ---
+   Chapter: Reading and Analysis of Maps
+   Text: a mobile telephone company that wants to
+spread its network in an area will need the
+maps of villages, towns and hills and
+forests to set up microwave towers.
+If someone wants to choose an
+appropriate place to set up a hospital
+what kind of maps would be useful
+to them? Make a list.
+Why do you think are maps useful to
+armies in times of war?
+Reading Thematic Maps
+You saw above that maps do not just
+show the names of places and the distances
+between them. They can also be used to
+show different kinds of information like the
+nature of the terrain (hilly, rock, plain etc),
+economic activities of people, languages
+spoken, literacy  etc. Usually a map
+focuses only on one aspect. Such maps are
+called ‘Thematic Maps’. There are, for
+example, political maps which give
+information about mandals, districts,
+states, countries, capitals etc. Some are
+physical maps which show mountains,
+rivers, plateaus etc. Some are ‘Land Use
+Maps’ which show how people use land. For
+
+   --- Hybrid Chunk #4 (score: 0.3994) ---
+   Chapter: Reading and Analysis of Maps
+   Text: information that we consider important
+about a place – for example, distribution
+of rainfall, soil types, population,
+languages spoken by people, crops grown,
+markets, schools, etc. A map maker may
+also leave out many features visible on a
+photo, like individual houses, trees, etc. A
+map actually is a model of a place giving
+those features that the map maker considers
+to be of importance. A photo may not be
+able to show you how much it rains in a
+place, or how hot it gets there or what
+languages people speak there – all these can
+be shown on a map. That is why people make
+different kinds of maps depending upon the
+purpose. You will now see some of the
+maps made in early times and how different
+they were depending upon the purpose.
+Maps Down the Ages
+Map making in India: From the very
+prehistoric times people have been
+speculating about the cosmos - earth,
+rivers, seas, skies etc. Often this
+speculation was depicted visually; we have
+a prehistoric painting from Jaora, in
+
+   --- Hybrid Chunk #5 (score: 0.3627) ---
+   Chapter: Reading and Analysis of Maps
+   Text: sailed along the sea coasts of the Indian
+Ocean too may have maintained elaborate
+maps or sketches of the coastline, giving
+location of ports, shoals, islands etc.
+The understanding of latitudes and
+longitudes helped in fixing location of
+various places. We find Aryabhata using
+SCERT TELANGANA3Social Studies Free distribution by T.S. Government 2019-20
+these concepts in the Fifth century CE. It
+is not clear if and when these were used in
+map making.
+In the Mughal times Indian map makers
+were introduced to the methods of Central
+Asian map makers and an atlas was prepared
+in Jaunpur in the seventeenth century by
+Sadiq Isfahani. He used latitudes and
+longitudes to determine location of places
+in his maps. By the end of the Mughal
+period when the British began mapping
+India, we learn of a wide variety of maps in
+use. Unfortunately most of these maps are
+lost and only a few have survived.
+Maps have a long history behind them.
+Some of the earliest surviving maps were
+
+   --- Hybrid Chunk #6 (score: 0.3602) ---
+   Chapter: Reading and Analysis of Maps
+   Text: place their own country in the middle
+of the map?
+Colonisation, Explorations,
+Military use and Map
+making
+When European powers
+colonised the entire continents
+like North and South Americas,
+Africa, Australia and Asia, they
+needed to know about the places,
+their climate, crops, mineral
+resources and the people living
+there. They sent scientific
+expeditions consisting of map
+Map 8: World map by Gerardus Mercator in the 16th century
+SCERT TELANGANA7Social Studies Free distribution by T.S. Government 2019-20
+makers and others to explore the different
+parts of the world and prepare maps. These
+teams fought their way into the interiors
+of continents. They crossed mountains,
+deserts, rivers and also gathered
+information. This information and the maps
+enabled the colonial powers to establish
+their rule over these areas and exploit their
+resources.
+When the British established their
+power in India, they began making detailed
+maps of the interiors of the country. They
+
+   --- Hybrid Chunk #7 (score: 0.3495) ---
+   Chapter: Reading and Analysis of Maps
+   Text: Similarities
+Differences
+3. Many people believe that the making of maps by the Colonial powers was a more powerful
+tool for exploitation and control of the colonies than guns. Do you agree? Why?(AS1)
+4. In what ways were the maps prepared by the British different from the one made by
+Ptolemy? (AS5)
+5. Read the paragraph “Use of maps in our times” on page 8 and answer the following
+question:
+What are the various purposes for which maps are used in our times? (AS2)
+6. Prepare a few questions to find out more about different types of maps. (AS5)
+Aerial photography:
+Aerial photography
+is the technique of
+taking of photographs of
+the ground from an
+elevated position, using
+aircrafts, helicopters,
+hot air balloons etc.
+Aerial photographs are
+not maps.
+Satellite imagery:
+Satellite imageries are the photographs
+of the earth taken by the artificial satellites
+launched into the space. These are used in
+many ways: map making, planning,
+meteorology, forestry, warfare etc.
+
+   --- Hybrid Chunk #8 (score: 0.3494) ---
+   Chapter: Reading and Analysis of Maps
+   Text: 1Social Studies Free distribution by T.S. Government 2019-20
+CHAPTER
+Reading and Analysis of Maps1
+You may recall making maps in Class VI and learning about maps which show heights.
+By now, you must have studied a large number of maps related to different places. Can you
+point out the difference between a map and a photograph of the same place taken from the
+sky? For exam-
+ple, look at the
+photograph
+(Fig 1.1) and
+the map (Map
+1) of the same
+place. Can you
+point out all the
+similarities and
+differences
+between the
+two?
+Fig 1.1:  Satellite photograph showing World
+Map 1:  World Outline Map
+SCERT TELANGANADiversity on the Earth2 Reading and Analysis of Maps
+A map, unlike a photograph, does not
+show any real features. A map is used by
+geographers to show features and
+information that we consider important
+about a place – for example, distribution
+of rainfall, soil types, population,
+languages spoken by people, crops grown,
+markets, schools, etc. A map maker may
+
+   --- Hybrid Chunk #9 (score: 0.3417) ---
+   Chapter: Reading and Analysis of Maps
+   Text: established that Mt Everest is the highest
+peak in the world (Mt Everest was named
+after George Everest, who measured its
+height for the first time using scientific
+methods). The survey began in Chennai
+Map 9: An early map of India
+SCERT TELANGANADiversity on the Earth8 Reading and Analysis of Maps
+because all heights are measured from the
+sea level.
+Maps were also in great demand during
+times of war as armies and air forces
+needed them. Thus, map making received
+great impetus during the two World Wars.
+Many governments tried to keep these
+detailed maps secret so that enemies could
+not use them. However, in our own times
+the use of satellite imagery has transformed
+the nature of mapping. We not only have very
+accurate and detailed maps, but it is no
+longer possible for governments to keep
+them as secrets. This information is available
+to all this people for study and use today.
+Do you think this free access to
+maps is a good thing? Why?
+  Why do you think did the colonial
+
+   --- Hybrid Chunk #10 (score: 0.3159) ---
+   Chapter: Reading and Analysis of Maps
+   Text: Satellite imageries are the photographs
+of the earth taken by the artificial satellites
+launched into the space. These are used in
+many ways: map making, planning,
+meteorology, forestry, warfare etc.
+You may be aware about the weather
+report in the daily newspapers and TV
+news channels. Try to collect, observe
+and interpret the weather map.
 Keywords
-1. Arctic circle 2. T undra vegetation 3. I cebergs
-4. Eskimos 5. Kayaks 6. Igloo
-1. Re-write the false statements with correct ones: (AS1)
-a) Animal body parts were used only in clothing.
-b) Major part of the food includes vegetables.
-
-   --- Hybrid Chunk #3 (score: 0.5356) ---
-   Chapter: The Polar Regions
-   Text: Seasons in the Tundra
-In the Tundra region it is extremely
-cold. It is difficult to even imagine the cold
-in the Tundra. In India, the sun rises and sets
-everyday. But this does not happen in the
-tundra. It is almost dark throughout
-November, December and January, since
-the sun does not rise at all. This is the
-winter of the Tundra, and it is bitterly cold
-during these months. You know that when
-it is extremely cold, water freezes to
-become ice. In this extreme cold, the water
-of the rivers, lakes and seas freezes. Strong
-cold winds blow and there is heavy snowfall.
-Due to the severe cold, dark and icy
-conditions, all the plants die. Even birds and
-animals leave this region and migrate
-elsewhere. The whole region becomes
-dark, deserted and desolate.
-Summer
-The sun begins to shine in the Tundra
-around February-March. In the beginning,
-the sun shines for a maximum of an hour
-and a half and then sets. Gradually, it
-lengthens to 2 hours, 6
-hours, 8 hours, 16 hours,
-
-   --- Hybrid Chunk #4 (score: 0.4415) ---
-   Chapter: The Polar Regions
-   Text: 4. Eskimos 5. Kayaks 6. Igloo
-1. Re-write the false statements with correct ones: (AS1)
-a) Animal body parts were used only in clothing.
-b) Major part of the food includes vegetables.
-c) Popular games amongst the people in Tundra are closely related to their daily
-lives.
-d) Contact with people from outside impacted Eskimos health.
-2. Based on what you studied about equator regions in Class VII, how is polar region
-different?  
-(AS1)
-3. What are the ways in which life of people in Tundra are dependent on climate of
-the region? Describe in the context of following aspects: (AS1)
-Food Dress Travel Shelter
-4. Create a wall paper with illustrations and descriptions comparing life with between
-your location and with that of Tundra. (AS6)
-5. Imagine one entire day (24 hours) when the sun does not set and another day when
-there is no sun. What changes will this make in your daily lives? Write a short note
-on them. (AS4)
-6. Find out the living places of Eskimos in the world map. (AS5)
-
-   --- Hybrid Chunk #5 (score: 0.4230) ---
-   Chapter: The Polar Regions
-   Text: and float into the ocean as icebergs.
-The land which was frozen and desolate
-in winter comes alive with colour during
-summer. When summer approaches, many
-multi-coloured plants, lichens, grass,
-shrubs and berries sprout all around. They
-bear flowers and fruits of different colours.
-Many birds and animals come to feed on
-them.
-Did you find any differences between
-figures 4.1 and 4.2?
-Vegetation
-Due to the cold, the upper soil surface
-of the region is frozen into a rock-like state
-all through the year. This is called
-Fig 4.1: The winter season in Tundra region
-SCERT TELANGANADiversity on the Earth42 The Polar Regions
-‘permafrost’. As there is little soil, only
-some small plants can grow. The
-underground soil being hard, it is difficult
-for trees to grow. Even if they manage to
-grow, the trees get damaged and uprooted
-with the strong winds and storms. So, most
-of the tundra region is tree-less.
-Mention five points about
-the summer in Tundra.
-Fill in the blanks
-- The sun does not
-
-   --- Hybrid Chunk #6 (score: 0.4200) ---
-   Chapter: The Polar Regions
-   Text: Can you imagine such a place? This region is very cold. So cold that only ice and snow can
-be seen - ice on land, ice on the streams, ice on the rivers and even the entire sea is frozen
-(recollect Chapter 2 of VI Class where you had answered about the frozen continent).
-Map 1: Polar regions in the
-Northern hemisphere on the
-world map
-Map 2: Closer view of Polar Region
-Which continents fall within this
-region?
-The northern part of the continents
-within the polar region is known as the
-Tundra. Tundra means very cold. Since the
-Tundra region gets very little sunlight, it has
-a unique type of vegetation known as the
-‘Tundra Vegetation’.
-Try to recall what happens as we move
-away from the equator.
-SCERT TELANGANA41Social Studies Free distribution by T.S. Government 2019-20
-Seasons in the Tundra
-In the Tundra region it is extremely
-cold. It is difficult to even imagine the cold
-in the Tundra. In India, the sun rises and sets
-everyday. But this does not happen in the
-
-   --- Hybrid Chunk #7 (score: 0.2746) ---
-   Chapter: The Polar Regions
-   Text: The Eskimos first entered North
-America about 5,000 years ago, crossing
-the Bering Straits from Asia. Today, the
-Eskimo population is not large, but it is
-growing.
-Why do you think people probably
-always did not live in the Tundra
-region?
-Fig 4.4: A very old photograph of Siberian Yupik woman
-holding walrus tusks
-Fig 4.5:
-Harpoon-a weapon
-to hunt seals
-Group Life
-The Eskimos live in
-fairly small groups.
-There are villages of
-over 500 people on the
-northern Alaska Coast. A
-typical group might have
-25 to 45 people. Eastern
-groups move from place
-to place throughout the
-year, following a fairly
-fixed order of seasonal
-activities. They spend
-the winter near the coast,
-hunting for seals and
-fishing. In summer, they move inland to
-hunt caribou and gather berries.
-Sometimes they cover a circuit of about
-1,100 kilometres. They cross snow and
-ice on sledges pulled by dogs, and
-they travel on water in open
-boats called umiaks. In the
-recent times motor boats
-have largely replaced
-
-   --- Hybrid Chunk #8 (score: 0.2599) ---
-   Chapter: The Polar Regions
-   Text: way of life developed to
-meet the challenges of the
-Far North. This section
-describes that way of life,
-which the Eskimos followed
-until recently.
-The most commonly
-accepted meaning of  'Eskimo' is
-Fig 4.3: A photograph of people in Polar region, 1930
-Fig 4.2: The summer season in Tundra region
-SCERT TELANGANA43Social Studies Free distribution by T.S. Government 2019-20
-"snowshoe-netter." There are two main
-groups referred to as Eskimos: Inuit and
-Yupik. Inuit in their language means "the
-people" or "the real people". The Eskimos
-are descendants of Siberia, now a part of
-Russia in the northern Asia.
-Eskimo languages have been spoken for
-thousands of years, but they were not
-written down until modern times. There are
-three main languages - Aleut, Yupik, and
-Inupik.
-The Eskimos first entered North
-America about 5,000 years ago, crossing
-the Bering Straits from Asia. Today, the
-Eskimo population is not large, but it is
-growing.
-Why do you think people probably
-
-   --- Hybrid Chunk #9 (score: 0.2578) ---
-   Chapter: The Polar Regions
-   Text: the traders. The outsiders in turn provided
-a steady source of metal tools and rifles.
-Because of the new tools and weapons
-and the new demand for fur, animals were
-hunted and killed in greater numbers. In
-some areas, animals such as caribou and
-seals were hunted almost to extinction.
-These outsiders brought new diseases
-to which the Eskimos had no immunity, or
-natural resistance. Smallpox, tuberculosis,
-influenza, whooping cough, pneumonia,
-mumps, scarlet fever, and diphtheria were
-the most dangerous of these diseases.
-After the late 1800's, large numbers of
-Europeans began to live year-round in the
-Arctic and these diseases became very
-serious.
-The pattern of the relationship
-between the Eskimos and outsiders has
-been described as "boom and bust".
-Waves of outsiders have brought brief
-periods of wealth, education, and
-employment. This was followed by
-periods of poverty and disorganisation.
-Each wave of activity has drawn the
-Eskimos into contact with different social
-
-   --- Hybrid Chunk #10 (score: 0.2179) ---
-   Chapter: The Polar Regions
-   Text: very large winter tents are made by placing
-heavy walrus skins over wood frames. On
-the northern coast of Alaska, dome-shaped
-houses are built of logs and whale ribs. The
-dome is raised over a depression in the
-ground and is covered with frozen turf. In
-Greenland, houses are built of stone slabs.
-Snow-houses are used only in the
-eastern and central regions. They are made
-from blocks of packed snow (not ice), built
-into a dome. Larger snow houses are used
-as winter residences. Long tunnel entrances
-provide storage space in these larger homes.
-The entrance tunnel opens into the house
-below the floor level. Some people on
-Tundra live throughout the year in  permanent
-houses built with wood and bricks.
-In the rear half of the house and on
-both sides of the door, there are snow
-benches about one metre high. The rear
-bench is covered with animal skins and is
-used for sleeping. The side benches
-support racks for drying clothes, food
-supplies, and seal-oil lamps that provide
+1.  Projection
+2.  Symbols
+3.  Geographer
+4.  Contour
+5. Cartography
+SCERT TELANGANA
 
 7. GENERATED ANSWER:
-The historical difficulty of establishing permanent human settlements in the Tundra region stems from several severe environmental challenges unique to the polar climate:
+Maps have a wide range of uses and applications, serving critical roles in planning, military operations, and overall development:
 
-1.  **Extreme and Prolonged Cold:** The Tundra region is characterized by being "extremely cold." During the winter months, temperatures are "bitterly cold," making continuous survival difficult and requiring specialized methods for heat and protection.
-2.  **Extended Darkness and Icy Conditions:** During the winter (specifically cited as November, December, and January), the sun does not rise at all, meaning the region is "almost dark throughout" these months. This lack of light, combined with the extreme cold, creates "dark, deserted and desolate" conditions.
-3.  **Permafrost and Lack of Deep Soil:** The underlying ground is permanently frozen. The "upper soil surface of the region is frozen into a rock-like state all through the year," which is called **permafrost**. This hard, frozen underground soil makes deep root growth difficult and limits farming or permanent construction methods.
-4.  **Treeless Landscape and Strong Winds:** Due to the combination of little soil, permafrost, and severe weather, the Tundra region is mostly treeless. Strong cold winds and storms damage and uproot any trees that might manage to grow, eliminating wood as a source for stable building materials and fuel.
-5.  **Seasonal Instability of Food Resources:** Due to the severe winter conditions, plants die off. Furthermore, many birds and animals "leave this region and migrate elsewhere" during the cold months, leading to a highly unstable and fluctuating food supply that historically necessitated a nomadic lifestyle (hunting and fishing) rather than permanent settlement.
+**1. Planning and Development:**
+
+*   **General Development:** Maps are extensively used for planning and development of countries, requiring planners to identify available resources and regional problems.
+*   **Infrastructure Planning:** They are essential for planning and setting up infrastructure like roads, hospitals, and schools. For example, planning the location of new schools requires studying various types of maps.
+*   **Resource Management (Water):** Maps help identify regions lacking drinking water. By comparing these maps with thematic maps showing water resources (rainfall, groundwater, rivers), planners can decide the best solutions, such as sinking tube wells, building dams, making tanks, or laying large pipes.
+*   **Economic Planning:** Maps aid in planning agricultural development, setting up new industries, and choosing appropriate locations for services like hospitals.
+*   **Business Applications:** Companies use maps to plan their business operations and work. For example, a mobile telephone company uses maps of villages, towns, hills, and forests to strategically set up microwave towers for network expansion.
+
+**2. Historical Uses and Military Operations (Warfare):**
+
+*   **Historical Uses:** Historically, maps were vital for trade, sailing, conquests, and colonizing new territories.
+*   **Military Use:** Maps are crucial to armies, especially during times of war. Their detailed information regarding terrain, routes, and strategic locations makes them essential tools for military and air forces. Map making received great impetus during the World Wars due to this demand.
+*   **Colonial Control:** Colonial powers invested heavily in preparing detailed maps to establish rule, exploit resources, and gather information about geography, climate, resources, and people in colonized areas.
+
+**3. Specialized Information and Modern Applications:**
+
+*   **Thematic Information:** Maps are used as thematic tools to show specific information beyond just places and distances. These thematic maps cover aspects like:
+    *   Nature of the terrain (hilly, rocky, plain).
+    *   Economic activities of people.
+    *   Distribution of rainfall, soil types, and crops grown.
+    *   Social data (population, languages spoken, literacy).
+*   **Modern Technology:** Maps are derived from modern sources like satellite imagery, which is used in applications such as map making, planning, meteorology, forestry, and warfare.
 
 ================================================================================
-Query processed in 28.03 seconds
+Query processed in 23.35 seconds
 ================================================================================
