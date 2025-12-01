@@ -1,576 +1,541 @@
 ================================================================================
-QUERY LOG - 2025-11-21 14:10:57
+QUERY LOG - 2025-12-01 11:25:26
 ================================================================================
 
 1. ORIGINAL QUERY:
-   hey why do you think people probably always did not live in the Tundra region
+   explain about the factors effecting the seasons?
 
 2. REFORMULATED QUERY:
-   Analyze the environmental reasons explaining why permanent human settlement was historically difficult in the Tundra region.
+   Identify and describe the astronomical and geographical factors responsible for causing the Earth's changing seasons.
    Classification: conceptual
-   Conceptual Score: 0.90
+   Conceptual Score: 0.95
 
 3. CHAPTER RANKING (5 chapters):
-   1. The Polar Regions (relevance: 0.36)
-   2. Landlords and Tenants under the British and the Nizam (relevance: 0.286)
-   3. Understanding Poverty (relevance: 0.281)
-   4. Disaster Management (relevance: 0.247)
-   5. Impact of Technology on Livelihoods (relevance: 0.242)
+   1. Earth Movements and Seasons (relevance: 0.633)
+   2. Energy from the Sun (relevance: 0.483)
+   3. The Polar Regions (relevance: 0.471)
+   4. Disaster Management (relevance: 0.27)
+   5. Reading and Analysis of Maps (relevance: 0.25)
 
 4. TOP 10 SEMANTIC SEARCH RESULTS:
 
-   --- Semantic Result #1 (score: 0.5962) ---
-   Chapter: The Polar Regions
-   Text: periods of wealth, education, and
-employment. This was followed by
-periods of poverty and disorganisation.
-Each wave of activity has drawn the
-Eskimos into contact with different social
-and economic forces. The once isolated
-northlands have been opened up by air
-travel, highways, powerful modern shi...
+   --- Semantic Result #1 (score: 0.7663) ---
+   Chapter: Earth Movements and Seasons
+   Text: answers. Let us try to understand why
+seasons change, why are some parts  of the
+earth warm and some cold and why are the
+seasons opposite in the Northern and
+Southern hemispheres.
+Factors Effects the seasons
+To understand these, we have to
+understand the complex interaction
+between several factors....
 
-   --- Semantic Result #2 (score: 0.5599) ---
-   Chapter: The Polar Regions
-   Text: 4. Eskimos 5. Kayaks 6. Igloo
-1. Re-write the false statements with correct ones: (AS1)
-a) Animal body parts were used only in clothing.
-b) Major part of the food includes vegetables.
-c) Popular games amongst the people in Tundra are closely related to their daily
-lives.
-d) Contact with people from ...
+   --- Semantic Result #2 (score: 0.7236) ---
+   Chapter: Earth Movements and Seasons
+   Text: and the stars appear to rise in the east and
+set in the west. This is, of course, an illusion
+created by the eastward spin of Earth.
+The first and foremost effect of earth’s
+rotation is the daily alternation of day and
+night, as portions of Earth’s surface are
+turned first toward and then away from ...
 
-   --- Semantic Result #3 (score: 0.5492) ---
-   Chapter: The Polar Regions
-   Text: with the strong winds and storms. So, most
-of the tundra region is tree-less.
-Mention five points about
-the summer in Tundra.
-Fill in the blanks
-- The sun does not
-appear during the
-month of ______
-and________
-- At this time, the
-water______ and
-the plants_______
-How do the people of
-Tundra get ligh...
+   --- Semantic Result #3 (score: 0.6440) ---
+   Chapter: Earth Movements and Seasons
+   Text: Spring in
+South
+Imagine that the Earth goes around
+the Sun but its axis is not tilted. How
+will it affect the change of seasons
+in Telangana? How will it affect the
+change of seasons in the northern
+region whose photograph you saw in
+the beginning of the chapter?
+sphere has winter and Southern Hemi-...
 
-   --- Semantic Result #4 (score: 0.4735) ---
-   Chapter: The Polar Regions
-   Text: The Eskimos first entered North
-America about 5,000 years ago, crossing
-the Bering Straits from Asia. Today, the
-Eskimo population is not large, but it is
-growing.
-Why do you think people probably
-always did not live in the Tundra
-region?
-Fig 4.4: A very old photograph of Siberian Yupik woman
-holdin...
+   --- Semantic Result #4 (score: 0.6054) ---
+   Chapter: Earth Movements and Seasons
+   Text: 365 days and 5.56 hours. This is the length
+of a year on the Earth. How does this cause
+the formation of seasons on the Earth?
+Had the Earth just gone around the Sun
+– it would have meant that a place would
+have had the same seasons throughout the
+year. The portions that get more sunshine
+would keep...
 
-   --- Semantic Result #5 (score: 0.4446) ---
-   Chapter: The Polar Regions
-   Text: the traders. The outsiders in turn provided
-a steady source of metal tools and rifles.
-Because of the new tools and weapons
-and the new demand for fur, animals were
-hunted and killed in greater numbers. In
-some areas, animals such as caribou and
-seals were hunted almost to extinction.
-These outsider...
+   --- Semantic Result #5 (score: 0.5937) ---
+   Chapter: Earth Movements and Seasons
+   Text: down their questions or doubts and try to answer them. (AS4)
+6. Imagine that the Earth does not rotate but goes around the Sun around the year. What
+difference will it make to the seasons and distribution of temperature? (AS4)
+7. Identify a country in the Temperate Belt in both Northern and Southern...
 
-   --- Semantic Result #6 (score: 0.4354) ---
-   Chapter: The Polar Regions
-   Text: and float into the ocean as icebergs.
-The land which was frozen and desolate
-in winter comes alive with colour during
-summer. When summer approaches, many
-multi-coloured plants, lichens, grass,
-shrubs and berries sprout all around. They
-bear flowers and fruits of different colours.
-Many birds and an...
+   --- Semantic Result #6 (score: 0.5907) ---
+   Chapter: Energy from the Sun
+   Text: December and decreases in the months of
+May, June. We will look at this in detail in
+the next chapter.
+Land and Water Contrasts
+The temperature distribution over land
+and oceans are quite different and varying.
+This will be very clear if we measure
+(record) the temperature of different
+places over d...
 
-   --- Semantic Result #7 (score: 0.4213) ---
-   Chapter: The Polar Regions
-   Text: Seasons in the Tundra
-In the Tundra region it is extremely
-cold. It is difficult to even imagine the cold
-in the Tundra. In India, the sun rises and sets
-everyday. But this does not happen in the
-tundra. It is almost dark throughout
-November, December and January, since
-the sun does not rise at all....
+   --- Semantic Result #7 (score: 0.5882) ---
+   Chapter: Energy from the Sun
+   Text: temperature in different parts of the world.
+Have you been to places that have a
+different climate than where you
+live? Describe it in the class.
+You know that the Sun is the source
+of heat on the Earth. But why do you
+think the heat varies from morning
+to night or from season to season and
+from pla...
 
-   --- Semantic Result #8 (score: 0.4063) ---
-   Chapter: The Polar Regions
-   Text: way of life developed to
-meet the challenges of the
-Far North. This section
-describes that way of life,
-which the Eskimos followed
-until recently.
-The most commonly
-accepted meaning of  'Eskimo' is
-Fig 4.3: A photograph of people in Polar region, 1930
-Fig 4.2: The summer season in Tundra region
-SCER...
+   --- Semantic Result #8 (score: 0.5852) ---
+   Chapter: Energy from the Sun
+   Text: Some gases like carbon dioxide prevent
+radiation of heat from the earth. Carbon
+dioxide in the atmosphere increases due to
+the increasing use of diesel and petrol, cutting
+down of forests etc. If the carbon dioxide
+proportion in the atmosphere increases then
+less heat will be radiated causing an inc...
 
-   --- Semantic Result #9 (score: 0.3757) ---
-   Chapter: The Polar Regions
-   Text: very large winter tents are made by placing
-heavy walrus skins over wood frames. On
-the northern coast of Alaska, dome-shaped
-houses are built of logs and whale ribs. The
-dome is raised over a depression in the
-ground and is covered with frozen turf. In
-Greenland, houses are built of stone slabs.
-Sn...
+   --- Semantic Result #9 (score: 0.5846) ---
+   Chapter: Earth Movements and Seasons
+   Text: 33Social Studies Free distribution by T.S. Government 2019-20
+CHAPTER
+Earth Movements and Seasons3
+Changing Seasons
+Human beings live along with a large
+community of plants and animals. We can
+observe constant change in our
+surroundings in the course of the year - the
+flowering and fruiting of trees...
 
-   --- Semantic Result #10 (score: 0.3638) ---
-   Chapter: The Polar Regions
-   Text: benches about one metre high. The rear
-bench is covered with animal skins and is
-used for sleeping. The side benches
-support racks for drying clothes, food
-supplies, and seal-oil lamps that provide
-light and heat. Sometimes, two large snow
-houses are joined together by tunnels.
-Some snow houses are ...
+   --- Semantic Result #10 (score: 0.5545) ---
+   Chapter: Earth Movements and Seasons
+   Text: called the Polarity of Axis.
+In the pictures, you can see what
+happens when the Earth goes around the
+Sun in this manner. During some months
+(June) the Northern Hemisphere is tilted
+towards the Sun while in some months, the
+Southern Hemisphere faces the Sun. As a
+result when the Northern Hemisphere ...
 
 5. TOP 10 BM25 KEYWORD SEARCH RESULTS:
 
    --- BM25 Result #1 (score: 1.0000) ---
-   Chapter: The Polar Regions
-   Text: Can you imagine such a place? This region is very cold. So cold that only ice and snow can
-be seen - ice on land, ice on the streams, ice on the rivers and even the entire sea is frozen
-(recollect Chapter 2 of VI Class where you had answered about the frozen continent).
-Map 1: Polar regions in the
-N...
-
-   --- BM25 Result #2 (score: 0.7831) ---
-   Chapter: The Polar Regions
-   Text: with the strong winds and storms. So, most
-of the tundra region is tree-less.
-Mention five points about
-the summer in Tundra.
-Fill in the blanks
-- The sun does not
-appear during the
-month of ______
-and________
-- At this time, the
-water______ and
-the plants_______
-How do the people of
-Tundra get ligh...
-
-   --- BM25 Result #3 (score: 0.6936) ---
-   Chapter: The Polar Regions
-   Text: Seasons in the Tundra
-In the Tundra region it is extremely
-cold. It is difficult to even imagine the cold
-in the Tundra. In India, the sun rises and sets
-everyday. But this does not happen in the
-tundra. It is almost dark throughout
-November, December and January, since
-the sun does not rise at all....
-
-   --- BM25 Result #4 (score: 0.6102) ---
-   Chapter: The Polar Regions
-   Text: periods of wealth, education, and
-employment. This was followed by
-periods of poverty and disorganisation.
-Each wave of activity has drawn the
-Eskimos into contact with different social
-and economic forces. The once isolated
-northlands have been opened up by air
-travel, highways, powerful modern shi...
-
-   --- BM25 Result #5 (score: 0.4058) ---
-   Chapter: The Polar Regions
-   Text: and float into the ocean as icebergs.
-The land which was frozen and desolate
-in winter comes alive with colour during
-summer. When summer approaches, many
-multi-coloured plants, lichens, grass,
-shrubs and berries sprout all around. They
-bear flowers and fruits of different colours.
-Many birds and an...
-
-   --- BM25 Result #6 (score: 0.2779) ---
-   Chapter: The Polar Regions
-   Text: 4. Eskimos 5. Kayaks 6. Igloo
-1. Re-write the false statements with correct ones: (AS1)
-a) Animal body parts were used only in clothing.
-b) Major part of the food includes vegetables.
-c) Popular games amongst the people in Tundra are closely related to their daily
-lives.
-d) Contact with people from ...
-
-   --- BM25 Result #7 (score: 0.2568) ---
-   Chapter: Forests:Using and Protecting
-   Text: water bodies, grazing...;
-e. rights including community tenures of habitat and habitation for primitive tribal groups
-and pre-agricultural communities;
-f. rights for conversion of Pattas or leases or grants issued by any local authority or
-any State Government on forest lands to titles;
-g. rights of...
-
-   --- BM25 Result #8 (score: 0.0659) ---
    Chapter: Earth Movements and Seasons
-   Text: Belt.
-Will the Sun shine directly on our
-heads in Telangana during any month?
-If yes, in which month?
-Find out the belt in which Delhi is
-situated and if it would receive
-snowfall during winters.
-If you move further north or south of
-the Temperate Belt, you will reach the Polar
-Region. The seasons i...
+   Text: down their questions or doubts and try to answer them. (AS4)
+6. Imagine that the Earth does not rotate but goes around the Sun around the year. What
+difference will it make to the seasons and distribution of temperature? (AS4)
+7. Identify a country in the Temperate Belt in both Northern and Southern...
 
-   --- BM25 Result #9 (score: 0.0577) ---
-   Chapter: The Polar Regions
-   Text: way of life developed to
-meet the challenges of the
-Far North. This section
-describes that way of life,
-which the Eskimos followed
-until recently.
-The most commonly
-accepted meaning of  'Eskimo' is
-Fig 4.3: A photograph of people in Polar region, 1930
-Fig 4.2: The summer season in Tundra region
-SCER...
+   --- BM25 Result #2 (score: 0.9398) ---
+   Chapter: Sports: Nationalism and Commerce
+   Text: when there is encouragement, support from the people who watch them.  Encouraging
+SCERT TELANGANA251Social Studies Free distribution by T.S. Government 2019-20
+the players is a trend in sports arena now.  The underlying principle is… unity and industry
+Sports promote unity which is a salient feature...
+
+   --- BM25 Result #3 (score: 0.7113) ---
+   Chapter: Earth Movements and Seasons
+   Text: 365 days and 5.56 hours. This is the length
+of a year on the Earth. How does this cause
+the formation of seasons on the Earth?
+Had the Earth just gone around the Sun
+– it would have meant that a place would
+have had the same seasons throughout the
+year. The portions that get more sunshine
+would keep...
+
+   --- BM25 Result #4 (score: 0.6068) ---
+   Chapter: Earth Movements and Seasons
+   Text: Spring in
+South
+Imagine that the Earth goes around
+the Sun but its axis is not tilted. How
+will it affect the change of seasons
+in Telangana? How will it affect the
+change of seasons in the northern
+region whose photograph you saw in
+the beginning of the chapter?
+sphere has winter and Southern Hemi-...
+
+   --- BM25 Result #5 (score: 0.5982) ---
+   Chapter: Earth Movements and Seasons
+   Text: called the Polarity of Axis.
+In the pictures, you can see what
+happens when the Earth goes around the
+Sun in this manner. During some months
+(June) the Northern Hemisphere is tilted
+towards the Sun while in some months, the
+Southern Hemisphere faces the Sun. As a
+result when the Northern Hemisphere ...
+
+   --- BM25 Result #6 (score: 0.4536) ---
+   Chapter: Earth Movements and Seasons
+   Text: and the stars appear to rise in the east and
+set in the west. This is, of course, an illusion
+created by the eastward spin of Earth.
+The first and foremost effect of earth’s
+rotation is the daily alternation of day and
+night, as portions of Earth’s surface are
+turned first toward and then away from ...
+
+   --- BM25 Result #7 (score: 0.2915) ---
+   Chapter: Earth Movements and Seasons
+   Text: gets, how much it rains, what happens
+to the plants and trees and animals,
+what food you get to eat etc.
+Find out if there is anyone in the class
+who has lived in distant places where
+the seasons are different. Get them
+to describe what happens there.
+Most of the Indian sub-continent
+witnesses broad...
+
+   --- BM25 Result #8 (score: 0.0842) ---
+   Chapter: Earth Movements and Seasons
+   Text: answers. Let us try to understand why
+seasons change, why are some parts  of the
+earth warm and some cold and why are the
+seasons opposite in the Northern and
+Southern hemispheres.
+Factors Effects the seasons
+To understand these, we have to
+understand the complex interaction
+between several factors....
+
+   --- BM25 Result #9 (score: 0.0473) ---
+   Chapter: Energy from the Sun
+   Text: body temperature is –5°C?
+Arrange the following temperatures
+from the highest to the lowest: 12°C,
+–16°C, 29°C, 0°C, – 4°C.
+At which of the above temperatures
+will we feel the hottest?
+At which of the above temperatures
+will we feel the coldest?
+Fig 2.4: Factors influencing temperature
+SCERT TELANGA...
 
    --- BM25 Result #10 (score: 0.0000) ---
-   Chapter: Forests:Using and Protecting
-   Text: Where do forests grow? This is a
-difficult question to answer. Several
-thousand years ago, forests grew almost
-everywhere where there was soil, sunshine
-and rain. Thus, forests did not grow only in
-the Arctic regions or high up in the snow
-covered Himalayas or sandy or rocky
-deserts, or on sandy sea...
+   Chapter: Energy from the Sun
+   Text: Where will the rays fall more
+slanting – in Japan or North Pole?
+Where will Sun’s rays fall more
+intensively, in Telangana or
+Rajasthan?
+If the Earth was flat and not curved,
+then which place would get more heat
+-Japan or the Equator, or both equally?
+Look at the globe and find out
+which countries w...
 
 6. FINAL HYBRID CHUNKS (Context sent to LLM):
 
-   --- Hybrid Chunk #1 (score: 0.6474) ---
-   Chapter: The Polar Regions
-   Text: with the strong winds and storms. So, most
-of the tundra region is tree-less.
-Mention five points about
-the summer in Tundra.
-Fill in the blanks
-- The sun does not
-appear during the
-month of ______
-and________
-- At this time, the
-water______ and
-the plants_______
-How do the people of
-Tundra get light in
-winter?
-The People of Tundra regions :
-Eskimos
-The Arctic is a region of vast, treeless
-plains, icy seas, and barren, rocky islands.
-This harsh, cold land is the home of the
-Eskimos. They live in the scattered
-settlements in Greenland, Canada, Alaska,
-and Siberia. For thousands of
-years, the Eskimos were
-isolated from other people.
-They lived by hunting and
-fishing and they developed a
-way of life well suited to
-their homeland.
-The Eskimos' traditional
-way of life developed to
-meet the challenges of the
-Far North. This section
-describes that way of life,
-which the Eskimos followed
-until recently.
-The most commonly
-accepted meaning of  'Eskimo' is
+   --- Hybrid Chunk #1 (score: 0.7603) ---
+   Chapter: Earth Movements and Seasons
+   Text: down their questions or doubts and try to answer them. (AS4)
+6. Imagine that the Earth does not rotate but goes around the Sun around the year. What
+difference will it make to the seasons and distribution of temperature? (AS4)
+7. Identify a country in the Temperate Belt in both Northern and Southern Hemisphere.
+Compare the seasons in those countries and your place. (AS5)
+8. What are the six seasons in Indian climate? (AS1)
+9. Read the first paragraph of this chapter and answer the following question:
+What is the impact of seasons on the lives of human beings? (AS2)
+SCERT TELANGANA
 
-   --- Hybrid Chunk #2 (score: 0.6020) ---
-   Chapter: The Polar Regions
-   Text: periods of wealth, education, and
-employment. This was followed by
-periods of poverty and disorganisation.
-Each wave of activity has drawn the
-Eskimos into contact with different social
-and economic forces. The once isolated
-northlands have been opened up by air
-travel, highways, powerful modern ships,
-and satellite communications. These
-changes have produced great strains on
-the Eskimo way of life.
-Fig 4.10: Walrus
-hunting in
-Chukota during
-the 2000s
-SCERT TELANGANADiversity on the Earth48 The Polar Regions
-Do you think lives of people in Tundra have changed for better or worst because of
-their interaction with outside world? Give reasons for your answer.
-Look at the pictures in this chapter. How has that dress and hunting changed?
-Keywords
-1. Arctic circle 2. T undra vegetation 3. I cebergs
-4. Eskimos 5. Kayaks 6. Igloo
-1. Re-write the false statements with correct ones: (AS1)
-a) Animal body parts were used only in clothing.
-b) Major part of the food includes vegetables.
+   --- Hybrid Chunk #2 (score: 0.6489) ---
+   Chapter: Earth Movements and Seasons
+   Text: 365 days and 5.56 hours. This is the length
+of a year on the Earth. How does this cause
+the formation of seasons on the Earth?
+Had the Earth just gone around the Sun
+– it would have meant that a place would
+have had the same seasons throughout the
+year. The portions that get more sunshine
+would keep getting it throughout the year
+in the same way and the vice-versa. But this
+is not so, because the Axis of Earth’s
+rotation is inclined (slanting) and points in
+the same direction throughout the year.
+What do we mean by ‘inclined axis’?
+The earth goes around the Sun – on a
+regular path (also called Orbit) on a level
+plane in open space. This is called the Orbital
+Plane. The earth’s axis of rotation does not
+stand vertical (that is forming a 90
+0 angle)
+on this plane but is tilted on it so as to form
+a 66.50 angle. In other words it is tilted by
+23.50 (900-66.50= 23.50). To understand this
+idea, look at the following pictures.
+Actually if we see the Earth from the
 
-   --- Hybrid Chunk #3 (score: 0.5356) ---
-   Chapter: The Polar Regions
-   Text: Seasons in the Tundra
-In the Tundra region it is extremely
-cold. It is difficult to even imagine the cold
-in the Tundra. In India, the sun rises and sets
-everyday. But this does not happen in the
-tundra. It is almost dark throughout
-November, December and January, since
-the sun does not rise at all. This is the
-winter of the Tundra, and it is bitterly cold
-during these months. You know that when
-it is extremely cold, water freezes to
-become ice. In this extreme cold, the water
-of the rivers, lakes and seas freezes. Strong
-cold winds blow and there is heavy snowfall.
-Due to the severe cold, dark and icy
-conditions, all the plants die. Even birds and
-animals leave this region and migrate
-elsewhere. The whole region becomes
-dark, deserted and desolate.
-Summer
-The sun begins to shine in the Tundra
-around February-March. In the beginning,
-the sun shines for a maximum of an hour
-and a half and then sets. Gradually, it
-lengthens to 2 hours, 6
-hours, 8 hours, 16 hours,
+   --- Hybrid Chunk #3 (score: 0.6288) ---
+   Chapter: Earth Movements and Seasons
+   Text: Spring in
+South
+Imagine that the Earth goes around
+the Sun but its axis is not tilted. How
+will it affect the change of seasons
+in Telangana? How will it affect the
+change of seasons in the northern
+region whose photograph you saw in
+the beginning of the chapter?
+sphere has winter and Southern Hemi-
+sphere has summer. You can also see that
+in some months like March and September,
+it is the Equator which faces the Sun
+directly and both the Northern and Southern
+Hemispheres get similar amount of energy
+from the Sun.
+SCERT TELANGANADiversity on the Earth38 Earth Movements and Seasons
+Temperature Belts on the Earth
+Let us see how the effect of the tilt of
+the Axis combines with the spherical shape
+of the Earth to influence distribution of
+solar heat over the Earth. We saw earlier
+that when the solar rays strike the Earth’s
+surface, they fall straight in portions which
+face the Sun directly and fall at an angle as
+you move away from that portion.
+The angle keeps increasing as we move
 
-   --- Hybrid Chunk #4 (score: 0.4415) ---
-   Chapter: The Polar Regions
-   Text: 4. Eskimos 5. Kayaks 6. Igloo
-1. Re-write the false statements with correct ones: (AS1)
-a) Animal body parts were used only in clothing.
-b) Major part of the food includes vegetables.
-c) Popular games amongst the people in Tundra are closely related to their daily
-lives.
-d) Contact with people from outside impacted Eskimos health.
-2. Based on what you studied about equator regions in Class VII, how is polar region
-different?  
-(AS1)
-3. What are the ways in which life of people in Tundra are dependent on climate of
-the region? Describe in the context of following aspects: (AS1)
-Food Dress Travel Shelter
-4. Create a wall paper with illustrations and descriptions comparing life with between
-your location and with that of Tundra. (AS6)
-5. Imagine one entire day (24 hours) when the sun does not set and another day when
-there is no sun. What changes will this make in your daily lives? Write a short note
-on them. (AS4)
-6. Find out the living places of Eskimos in the world map. (AS5)
+   --- Hybrid Chunk #4 (score: 0.6129) ---
+   Chapter: Earth Movements and Seasons
+   Text: and the stars appear to rise in the east and
+set in the west. This is, of course, an illusion
+created by the eastward spin of Earth.
+The first and foremost effect of earth’s
+rotation is the daily alternation of day and
+night, as portions of Earth’s surface are
+turned first toward and then away from the
+Sun. This variation in the exposure to
+SCERT TELANGANADiversity on the Earth36 Earth Movements and Seasons
+Thus, rotation helps the entire earth to get
+heat and light consistently on a daily basis.
+3. Earth's ‘Tilt’ and Revolution Around
+    the Sun
+The earth revolves around the Sun while
+rotating around its own axis. That is, it spins
+like a 'top' and at the same time, keeps
+moving forward around the Sun. The motion
+of the earth around the Sun is called
+‘revolution’. Each revolution takes about
+365 days and 5.56 hours. This is the length
+of a year on the Earth. How does this cause
+the formation of seasons on the Earth?
+Had the Earth just gone around the Sun
 
-   --- Hybrid Chunk #5 (score: 0.4230) ---
-   Chapter: The Polar Regions
-   Text: and float into the ocean as icebergs.
-The land which was frozen and desolate
-in winter comes alive with colour during
-summer. When summer approaches, many
-multi-coloured plants, lichens, grass,
-shrubs and berries sprout all around. They
-bear flowers and fruits of different colours.
-Many birds and animals come to feed on
-them.
-Did you find any differences between
-figures 4.1 and 4.2?
-Vegetation
-Due to the cold, the upper soil surface
-of the region is frozen into a rock-like state
-all through the year. This is called
-Fig 4.1: The winter season in Tundra region
-SCERT TELANGANADiversity on the Earth42 The Polar Regions
-‘permafrost’. As there is little soil, only
-some small plants can grow. The
-underground soil being hard, it is difficult
-for trees to grow. Even if they manage to
-grow, the trees get damaged and uprooted
-with the strong winds and storms. So, most
-of the tundra region is tree-less.
-Mention five points about
-the summer in Tundra.
-Fill in the blanks
-- The sun does not
+   --- Hybrid Chunk #5 (score: 0.5724) ---
+   Chapter: Earth Movements and Seasons
+   Text: called the Polarity of Axis.
+In the pictures, you can see what
+happens when the Earth goes around the
+Sun in this manner. During some months
+(June) the Northern Hemisphere is tilted
+towards the Sun while in some months, the
+Southern Hemisphere faces the Sun. As a
+result when the Northern Hemisphere has
+summer, Southern Hemisphere has its
+winter. When six months later (December)
+the position changes, Northern Hemi-
+Fig 3.4: A view of the earth from the Moon
+Winter in
+North
+Fig 3.3: Seasons in the North and South hemisphere
+March 21
+June 21
+September 23
+December 22
+Orbital plane
+Orbital path
+..........................................................................................
+Summer in
+South
+Summer in
+North
+Winter in
+South
+Spring in North
+Autumn in
+South
+Autumn in
+North
+Spring in
+South
+Imagine that the Earth goes around
+the Sun but its axis is not tilted. How
+will it affect the change of seasons
+in Telangana? How will it affect the
+change of seasons in the northern
 
-   --- Hybrid Chunk #6 (score: 0.4200) ---
-   Chapter: The Polar Regions
-   Text: Can you imagine such a place? This region is very cold. So cold that only ice and snow can
-be seen - ice on land, ice on the streams, ice on the rivers and even the entire sea is frozen
-(recollect Chapter 2 of VI Class where you had answered about the frozen continent).
-Map 1: Polar regions in the
-Northern hemisphere on the
-world map
-Map 2: Closer view of Polar Region
-Which continents fall within this
-region?
-The northern part of the continents
-within the polar region is known as the
-Tundra. Tundra means very cold. Since the
-Tundra region gets very little sunlight, it has
-a unique type of vegetation known as the
-‘Tundra Vegetation’.
-Try to recall what happens as we move
-away from the equator.
-SCERT TELANGANA41Social Studies Free distribution by T.S. Government 2019-20
-Seasons in the Tundra
-In the Tundra region it is extremely
-cold. It is difficult to even imagine the cold
-in the Tundra. In India, the sun rises and sets
-everyday. But this does not happen in the
+   --- Hybrid Chunk #6 (score: 0.4866) ---
+   Chapter: Earth Movements and Seasons
+   Text: answers. Let us try to understand why
+seasons change, why are some parts  of the
+earth warm and some cold and why are the
+seasons opposite in the Northern and
+Southern hemispheres.
+Factors Effects the seasons
+To understand these, we have to
+understand the complex interaction
+between several factors. These are:
+1) The spherical shape of the Earth and
+the curvature of its surface.
+2) Daily rotation of the Earth on its own
+Axis.
+3) The tilt of the Axis of rotation
+compared to the plane on which the
+Earth moves.
+4) The Earth’s movement around the Sun
+once a year (revolution).
+1. Curvature of the Earth
+You have already studied the impact of
+the spherical shape of the Earth and how
+this causes distribution of heat over the
+Earth’s surface differently, how the region
+around the Equator becomes warmer than
+those near the Poles.
+2. Earth’s Rotation on its Axis
+The Earth rotates or goes around just
+like a ‘top’ spins. What does it go around?
+It actually rotates around an imaginary line
 
-   --- Hybrid Chunk #7 (score: 0.2746) ---
-   Chapter: The Polar Regions
-   Text: The Eskimos first entered North
-America about 5,000 years ago, crossing
-the Bering Straits from Asia. Today, the
-Eskimo population is not large, but it is
-growing.
-Why do you think people probably
-always did not live in the Tundra
-region?
-Fig 4.4: A very old photograph of Siberian Yupik woman
-holding walrus tusks
-Fig 4.5:
-Harpoon-a weapon
-to hunt seals
-Group Life
-The Eskimos live in
-fairly small groups.
-There are villages of
-over 500 people on the
-northern Alaska Coast. A
-typical group might have
-25 to 45 people. Eastern
-groups move from place
-to place throughout the
-year, following a fairly
-fixed order of seasonal
-activities. They spend
-the winter near the coast,
-hunting for seals and
-fishing. In summer, they move inland to
-hunt caribou and gather berries.
-Sometimes they cover a circuit of about
-1,100 kilometres. They cross snow and
-ice on sledges pulled by dogs, and
-they travel on water in open
-boats called umiaks. In the
-recent times motor boats
-have largely replaced
+   --- Hybrid Chunk #7 (score: 0.3853) ---
+   Chapter: Sports: Nationalism and Commerce
+   Text: when there is encouragement, support from the people who watch them.  Encouraging
+SCERT TELANGANA251Social Studies Free distribution by T.S. Government 2019-20
+the players is a trend in sports arena now.  The underlying principle is… unity and industry
+Sports promote unity which is a salient feature in nation building... Representing a
+nation is a nationalistic feeling.
+Q. Why is there much commercial support for cricket than other games?
+ A. Television, media, sponsors are the factors for this. Other games need to be
+given publicity and encouragement.
+Q. Do you see this game as a career or entertainment only?
+A. mmmm… upto my middle school I enjoyed it, now I see it as a profession. I
+would like to win laurels to my country through this…
+Q. Is cricket overshadowing other games?
+A. Many people believe that too much significance is being given to cricket in our
+country. Companies sponsor the game and Sports channels broadcast the matches live.
 
-   --- Hybrid Chunk #8 (score: 0.2599) ---
-   Chapter: The Polar Regions
-   Text: way of life developed to
-meet the challenges of the
-Far North. This section
-describes that way of life,
-which the Eskimos followed
-until recently.
-The most commonly
-accepted meaning of  'Eskimo' is
-Fig 4.3: A photograph of people in Polar region, 1930
-Fig 4.2: The summer season in Tundra region
-SCERT TELANGANA43Social Studies Free distribution by T.S. Government 2019-20
-"snowshoe-netter." There are two main
-groups referred to as Eskimos: Inuit and
-Yupik. Inuit in their language means "the
-people" or "the real people". The Eskimos
-are descendants of Siberia, now a part of
-Russia in the northern Asia.
-Eskimo languages have been spoken for
-thousands of years, but they were not
-written down until modern times. There are
-three main languages - Aleut, Yupik, and
-Inupik.
-The Eskimos first entered North
-America about 5,000 years ago, crossing
-the Bering Straits from Asia. Today, the
-Eskimo population is not large, but it is
-growing.
-Why do you think people probably
+   --- Hybrid Chunk #8 (score: 0.3485) ---
+   Chapter: Energy from the Sun
+   Text: December and decreases in the months of
+May, June. We will look at this in detail in
+the next chapter.
+Land and Water Contrasts
+The temperature distribution over land
+and oceans are quite different and varying.
+This will be very clear if we measure
+(record) the temperature of different
+places over different continents and
+oceans. Land is considered as a good
+conductor of heat, whereas water bodies
+are different. While land gets heated and
+cooled quickly, oceans will take time to
+heat and cool.
+Can you tell why there is difference
+in heating of land and water?
+ In the map (p.22), the regions marked
+in brown receive maximum heat while the
+regions shaded with blue get the least.
+Heating of the Atmosphere
+You may be surprised to know that the
+atmosphere or the air around us is not heated
+directly by the rays of the Sun. In fact, it
+actually allows the rays to pass through
+without being heated by them. The sun rays
+first heat the Earth’s surface. This, in turn,
 
-   --- Hybrid Chunk #9 (score: 0.2578) ---
-   Chapter: The Polar Regions
-   Text: the traders. The outsiders in turn provided
-a steady source of metal tools and rifles.
-Because of the new tools and weapons
-and the new demand for fur, animals were
-hunted and killed in greater numbers. In
-some areas, animals such as caribou and
-seals were hunted almost to extinction.
-These outsiders brought new diseases
-to which the Eskimos had no immunity, or
-natural resistance. Smallpox, tuberculosis,
-influenza, whooping cough, pneumonia,
-mumps, scarlet fever, and diphtheria were
-the most dangerous of these diseases.
-After the late 1800's, large numbers of
-Europeans began to live year-round in the
-Arctic and these diseases became very
-serious.
-The pattern of the relationship
-between the Eskimos and outsiders has
-been described as "boom and bust".
-Waves of outsiders have brought brief
-periods of wealth, education, and
-employment. This was followed by
-periods of poverty and disorganisation.
-Each wave of activity has drawn the
-Eskimos into contact with different social
+   --- Hybrid Chunk #9 (score: 0.3470) ---
+   Chapter: Energy from the Sun
+   Text: temperature in different parts of the world.
+Have you been to places that have a
+different climate than where you
+live? Describe it in the class.
+You know that the Sun is the source
+of heat on the Earth. But why do you
+think the heat varies from morning
+to night or from season to season and
+from place to place? We are listing
+some variations here. Try to think a
+reason for it and discuss in the class
+before you proceed to read this
+chapter.
+1. Cool in the early morning and
+warmer in the afternoon.
+2. Warm in summer and cool in winter.
+3. Cool on hill tops and warm in the
+plains.
+4. Warm in Equatorial region and cold
+in Polar region.
+Solar Energy and Sun’s Rays
+The Sun is the principal source of
+energy on the Earth’s surface. It is like a
+powerhouse which generates and gives out
+energy in the form of light and heat. This
+SCERT TELANGANA19Social Studies Free distribution by T.S. Government 2019-20
+energy which is constantly emitted by the
+sun is known as solar radiations. When a
 
-   --- Hybrid Chunk #10 (score: 0.2179) ---
-   Chapter: The Polar Regions
-   Text: very large winter tents are made by placing
-heavy walrus skins over wood frames. On
-the northern coast of Alaska, dome-shaped
-houses are built of logs and whale ribs. The
-dome is raised over a depression in the
-ground and is covered with frozen turf. In
-Greenland, houses are built of stone slabs.
-Snow-houses are used only in the
-eastern and central regions. They are made
-from blocks of packed snow (not ice), built
-into a dome. Larger snow houses are used
-as winter residences. Long tunnel entrances
-provide storage space in these larger homes.
-The entrance tunnel opens into the house
-below the floor level. Some people on
-Tundra live throughout the year in  permanent
-houses built with wood and bricks.
-In the rear half of the house and on
-both sides of the door, there are snow
-benches about one metre high. The rear
-bench is covered with animal skins and is
-used for sleeping. The side benches
-support racks for drying clothes, food
-supplies, and seal-oil lamps that provide
+   --- Hybrid Chunk #10 (score: 0.3453) ---
+   Chapter: Energy from the Sun
+   Text: Some gases like carbon dioxide prevent
+radiation of heat from the earth. Carbon
+dioxide in the atmosphere increases due to
+the increasing use of diesel and petrol, cutting
+down of forests etc. If the carbon dioxide
+proportion in the atmosphere increases then
+less heat will be radiated causing an increase
+in global temperatures. This results in what
+is called ‘Global Warming’.
+Even though more intense sun rays fall
+on Equatorial region, it is usually cloudy
+there after midday and less sun rays fall on
+the ground. Hence, Equatorial regions are
+not as warm as the regions immediately
+north or south of them.
+But this is not all. As the Earth goes
+around the Sun in the course of the year,
+the angles of incidence constantly change.
+Thus, the angle of incidence increases in
+the north during the months of November,
+December and decreases in the months of
+May, June. We will look at this in detail in
+the next chapter.
+Land and Water Contrasts
+The temperature distribution over land
 
 7. GENERATED ANSWER:
-The historical difficulty of establishing permanent human settlements in the Tundra region stems from several severe environmental challenges unique to the polar climate:
+The changing seasons on Earth are caused by the complex interaction of astronomical and geographical factors, primarily the Earth’s movement and the orientation of its axis.
 
-1.  **Extreme and Prolonged Cold:** The Tundra region is characterized by being "extremely cold." During the winter months, temperatures are "bitterly cold," making continuous survival difficult and requiring specialized methods for heat and protection.
-2.  **Extended Darkness and Icy Conditions:** During the winter (specifically cited as November, December, and January), the sun does not rise at all, meaning the region is "almost dark throughout" these months. This lack of light, combined with the extreme cold, creates "dark, deserted and desolate" conditions.
-3.  **Permafrost and Lack of Deep Soil:** The underlying ground is permanently frozen. The "upper soil surface of the region is frozen into a rock-like state all through the year," which is called **permafrost**. This hard, frozen underground soil makes deep root growth difficult and limits farming or permanent construction methods.
-4.  **Treeless Landscape and Strong Winds:** Due to the combination of little soil, permafrost, and severe weather, the Tundra region is mostly treeless. Strong cold winds and storms damage and uproot any trees that might manage to grow, eliminating wood as a source for stable building materials and fuel.
-5.  **Seasonal Instability of Food Resources:** Due to the severe winter conditions, plants die off. Furthermore, many birds and animals "leave this region and migrate elsewhere" during the cold months, leading to a highly unstable and fluctuating food supply that historically necessitated a nomadic lifestyle (hunting and fishing) rather than permanent settlement.
+### Astronomical Factors
+
+1.  **Earth’s Revolution Around the Sun:**
+    *   The Earth moves around the Sun on a regular path called the Orbit, a movement known as **revolution**. Each revolution takes approximately 365 days and 5.56 hours, establishing the length of a year. If the Earth merely revolved without its axis being tilted, a place would have the same season throughout the year.
+
+2.  **The Inclination (Tilt) of the Earth’s Axis:**
+    *   The Earth's axis of rotation is **inclined** (slanting) rather than standing vertical on its orbital plane. The axis is tilted by 23.5° (forming a 66.5° angle with the orbital plane).
+    *   This inclined axis points in the same direction throughout the year, a concept known as the **Polarity of Axis**.
+    *   The combination of the revolution and the constant tilt causes the hemispheres to receive varying amounts of direct sunlight during the year. For instance, during some months (like June), the Northern Hemisphere is tilted towards the Sun, resulting in summer there, while the Southern Hemisphere simultaneously experiences winter. Six months later (like December), this position changes, and the Southern Hemisphere faces the Sun.
+
+### Geographical Factors
+
+1.  **Spherical Shape and Curvature of the Earth:**
+    *   Due to the Earth's spherical shape and the curvature of its surface, solar heat is distributed differently across the globe.
+    *   Solar rays fall straight (directly) on portions facing the Sun, but fall at an angle as one moves away from that portion. This causes the region around the Equator to generally be warmer than the regions near the Poles. The curvature combines with the axial tilt to influence the distribution of solar heat over the Earth and determines the angle at which sun rays strike the surface, which is crucial for seasonal intensity.
 
 ================================================================================
-Query processed in 28.03 seconds
+Query processed in 25.20 seconds
 ================================================================================
